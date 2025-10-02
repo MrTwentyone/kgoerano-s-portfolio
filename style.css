@@ -153,7 +153,8 @@ section
     margin: 0rem 10rem;
     box-sizing: border-box;
     min-height: fit-content;
-   width: 100%; 
+    
+    
 }
 .section-container
 {
@@ -174,6 +175,7 @@ section
     height: 400px;
     width: 400px;
     margin: auto 0;
+    border-radius: 400px;
 }
 .section__text
 {
@@ -297,7 +299,7 @@ section
     border-color: rgb(163,163,163);
     text-align: center;
 }
-.section-container
+.section-
 {
     gap: 4rem;
     height: 80%;
@@ -321,7 +323,7 @@ section
     font-size: 1.75rem;
     margin-bottom: 2rem;
 }
-.experence-details-conatiner
+.experience-details-container
 {
     display: flex;
     justify-content: center;
@@ -349,3 +351,79 @@ article .icon
     cursor:default;
 }
 /*PROJECTS*/
+.project-img
+{
+    width: 100%;
+}
+#projects
+{
+    position: relative;
+}
+.color-container
+{
+    border-color: rgb(163,163,163);
+    background: rgb(250,250,250);
+}
+.project-img
+{
+    width: 90%;
+    border-radius: 2rem;
+    height: 90%;
+}
+.project-title
+{
+    margin: 1rem;
+    color: black;
+}
+.project-btn
+{
+    color: black;
+    border-color: rgb(163,163,163);
+}
+/*CONTACT*/
+#contact
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height:70vh ;
+}
+.contact-info-upper-container
+{
+    display: flex;
+    justify-content: center;
+    border-radius: 2rem;
+    border: rgb(53,53,53) solid 0.1rem;
+    border-color: rgb(163,163,163);
+    background-color: rgb(250,250,250);
+    margin: 2rem auto;
+}
+.contact-info-container
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:0.5rem;
+    margin: 1rem;
+}
+.contact-info-container p{
+    font-size: large;
+}
+.contact-icon
+{
+    cursor: default;
+
+}
+.email-icon
+{
+    height: 3,5rem;
+}
+/*FOOTER*/
+footer
+{
+    height: 26vh;
+    margin:0 1rem
+}
+footer p{
+    text-align: center;
+}
